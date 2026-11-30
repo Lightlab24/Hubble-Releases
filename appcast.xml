@@ -6,41 +6,47 @@
     <description>Stable and beta Hubble updates</description>
     <language>en</language>
     <item>
-      <title>Hubble 2.4.0-beta.1</title>
-      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.4.0-beta.1</link>
-      <pubDate>Sat, 28 Nov 2026 15:08:43 GMT</pubDate>
-      <description># Hubble 2.4.0 beta 1
+      <title>Hubble 2.4.0-beta.2</title>
+      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.4.0-beta.2</link>
+      <pubDate>Mon, 30 Nov 2026 20:58:47 GMT</pubDate>
+      <description># Hubble 2.4.0 beta 2
 
-- **Modules in their own windows.** Right-click a module in the sidebar and choose **Open in its own window ›** for the whole module or one of its parts, such as Cyanview&apos;s Camera Configuration. Each window shows only that module, is titled with the module&apos;s name and the part it shows, such as &quot;Hubble - Cyanview - Camera Configuration&quot;, and opens again where it was at the next start. The module stays usable in the main window too.
-- **Name your modules.** Rename a module from the sidebar or from Module Connections, and the same name shows in the sidebar, its windows, the menus and the Status Log.
-- **Pop-overs on Stream Deck (Beta).** Group buttons into a pop-over from the Button Matrix&apos;s right-click menu. A main key with a folded corner opens its sub buttons over the page while the other keys dim; pressing it again or changing page closes it. Pop-overs can be duplicated, ungrouped and arranged on the Button layout page.
-- **One search field.** ⌘F opens one field in the Button Matrix: **Find** marks matches, **Rows** shows only the rows that match, and **Columns** shows only the columns that match. A match inside a folded pop-over opens it while the search shows it. Module grids get the same field when their module uses it. Searching never changes what is saved.
-- **Turn a whole action column off.** A switch in an action column&apos;s header, or its right-click menu, stops that column&apos;s actions and its feedback on every key, and dims its cells. A collapsed column too narrow for the switch shows its name instead.
-- **Undo in module grids.** A module grid that asks for it gets Undo and Redo from Hubble, with ⌘Z, ⇧⌘Z and the Edit menu. Each paste, fill, clear, cut and choice is one step, and an Undo leaves alone a cell that has changed since.
-- **Button layout and Stream Deck:**
-  - Two-finger drag pans the key grid, and a pinch zooms it.
-  - Page up, Page down, Home and go-to-page work on any key or dial.
-  - Highlight on device lights every selected button&apos;s key, not only one.
-  - An autofill drag replaces the Hubble buttons already on square keys and leaves encoders alone.
-  - Saving a Companion page takes about 0.13 s instead of 1.7 s, and the key grid no longer empties and rebuilds while a page reloads.
-- **Faster module grids.** Selecting and editing cells on a large module grid redraws in less time. On Camera Control, an Enter reaches the screen in about 40 ms instead of about 60 ms.
+- **One list for a key&apos;s feedback.** Double-click any feedback cell and every feedback on that key opens in one editor, listed by part of the key or by action. Where two feedbacks can light the same part it says **Overlap**, with one line saying what the key shows when both are on. **When feedbacks overlap** chooses per key: **Newest wins**, or **List order**, where you drag the feedbacks into the order you want.
+- **Feedback column.** A new column beside Live Key shows, for each key, what can light its Background, Outline and Bar, and how many parts overlap. Double-click it to open the editor on the whole key.
+- **Feedback defaults.** A default is a named look for one action&apos;s feedbacks. Any key running that action can use it, by its menu in the editor or by typing its name after `=` in the action&apos;s feedback cell, and every key that uses it follows it.
+  - Every action has a default new keys start with. Until you choose another it is **Main**, which holds the look the module ships with, and keys you never changed are on it.
+  - A default can also set where the bar sits.
+  - An action with one feedback color, such as a router&apos;s Select SRC, has defaults too.
+  - **None** in a key&apos;s menu takes it off its default and keeps the look it has.
+- **Key text.** Button Text and Button Text 2 are now **Text Line 1** and **Text Line 2**: each is a line of its own on the key. Auto text size picks from a few sizes, so neighbouring keys match, and Hubble draws the text on Companion keys the same way it draws its own.
+- **Key outline.** The outline runs from the key&apos;s edge inward, is thicker, and goes round three sides beside a bar.
+- **Button layout page redesigned.** Keys are drawn as the deck shows them, the device is one dark body, and a main key&apos;s corner tab opens its pop-over.
+- **Pop-overs on Companion pages.** A Companion page can hold pop-overs, and the Button editor has a Pop-over section on a main button. Presets keep a page&apos;s pop-overs, loading one gives exactly the saved page, and Enter updates the selected preset.
+- **Module updates.** **Updates** on Module Connections lists every module with a newer version and what changed, with **Update** and **Update all**, and the sidebar shows the count. **Update automatically** covers every module, and **Use beta updates** counts beta releases as updates. New versions install only when Hubble restarts.
+- **Search modules.** A search field on Module Connections narrows the list by name, type, address or status. ⌘F puts the cursor in it.
+- **Module pages and windows:**
+  - A module opens in its own window at once.
+  - Every page is live and usable in every window.
+  - The pages shown most recently stay loaded, so switching back takes a frame or two.
+  - Edits made in a module window survive closing it or quitting HubDash.
+  - **Clear all columns** asks first, and its notice offers Undo.
 - **Fixes:**
-  - A very long failure message, or a refused live result in one row, no longer stops the core runtime.
-  - Moving rows that split a formula&apos;s range keeps the range&apos;s pieces instead of showing `#REF!`.
-  - A right-click menu opened right after another one closes keeps its focus.
-  - A DIT Browse workspace action reports the workspace that is showing.
-  - A retired module removed from an imported file no longer leaves its name behind.
-  - An unchanged button is no longer marked Edited.
-- **Module versions.** Module parts in windows, the search field and undo in a module&apos;s own page come with each module&apos;s next version, which needs this Hubble.
+  - Saving a Companion page that has pop-overs no longer fails.
+  - A Stream Deck pop-over key runs what it shows, and covered keys take presses once the pop-over has settled.
+  - Undo and Redo in module grids change only the cells they changed.
+  - Promoting a module release to Stable no longer stops update checks, and an automatic update follows the channel a release has now.
+  - Importing an older file says which camera mappings it loses before you import it.
+  - An edit that took over from another is still sent when the one under it fails.
+- **Companion module 0.3.10** comes with this beta. Hubble asks you to install it before it writes a page that needs it.
 
-This beta upgrades the saved workspace. Earlier versions of Hubble can&apos;t open it afterwards.
+This beta upgrades the saved workspace. Earlier versions of Hubble, 2.4.0 beta 1 included, can&apos;t open it afterwards.
 
 This is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble&apos;s **Check for Updates…** window.</description>
-      <sparkle:version>2.4.0b1</sparkle:version>
-      <sparkle:shortVersionString>2.4.0-beta.1</sparkle:shortVersionString>
+      <sparkle:version>2.4.0b2</sparkle:version>
+      <sparkle:shortVersionString>2.4.0-beta.2</sparkle:shortVersionString>
       <sparkle:channel>beta</sparkle:channel>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.4.0-beta.1/Hubble-2.4.0-beta.1.pkg" sparkle:edSignature="wJgYfy+hm/vvjr1EWQ9pBSbjGXpnmao2Yaq9wYSMC0Y7Tu+huhLv/2ignB+KKRzkpP+jfnQR9Vv7oYk8ghr1AQ==" length="205232327" sparkle:installationType="package" type="application/octet-stream" />
+      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.4.0-beta.2/Hubble-2.4.0-beta.2.pkg" sparkle:edSignature="8ZdgU6gjwoYw+4uh1CmreS+TYbfc5Gqat1hFty3WOSNvt2CSf0WBKZTpiTPYRDVjitOxgEP9tvAj+UfSApPoCg==" length="205510627" sparkle:installationType="package" type="application/octet-stream" />
     </item>
     <item>
       <title>Hubble 2.3.0</title>
