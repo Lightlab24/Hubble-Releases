@@ -6,47 +6,25 @@
     <description>Stable and beta Hubble updates</description>
     <language>en</language>
     <item>
-      <title>Hubble 2.4.0-beta.2</title>
-      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.4.0-beta.2</link>
-      <pubDate>Mon, 30 Nov 2026 20:58:47 GMT</pubDate>
-      <description># Hubble 2.4.0 beta 2
+      <title>Hubble 2.4.0-beta.3</title>
+      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.4.0-beta.3</link>
+      <pubDate>Mon, 30 Nov 2026 22:00:20 GMT</pubDate>
+      <description># Hubble 2.4.0 beta 3
 
-- **One list for a key&apos;s feedback.** Double-click any feedback cell and every feedback on that key opens in one editor, listed by part of the key or by action. Where two feedbacks can light the same part it says **Overlap**, with one line saying what the key shows when both are on. **When feedbacks overlap** chooses per key: **Newest wins**, or **List order**, where you drag the feedbacks into the order you want.
-- **Feedback column.** A new column beside Live Key shows, for each key, what can light its Background, Outline and Bar, and how many parts overlap. Double-click it to open the editor on the whole key.
-- **Feedback defaults.** A default is a named look for one action&apos;s feedbacks. Any key running that action can use it, by its menu in the editor or by typing its name after `=` in the action&apos;s feedback cell, and every key that uses it follows it.
-  - Every action has a default new keys start with. Until you choose another it is **Main**, which holds the look the module ships with, and keys you never changed are on it.
-  - A default can also set where the bar sits.
-  - An action with one feedback color, such as a router&apos;s Select SRC, has defaults too.
-  - **None** in a key&apos;s menu takes it off its default and keeps the look it has.
-- **Key text.** Button Text and Button Text 2 are now **Text Line 1** and **Text Line 2**: each is a line of its own on the key. Auto text size picks from a few sizes, so neighbouring keys match, and Hubble draws the text on Companion keys the same way it draws its own.
-- **Key outline.** The outline runs from the key&apos;s edge inward, is thicker, and goes round three sides beside a bar.
-- **Button layout page redesigned.** Keys are drawn as the deck shows them, the device is one dark body, and a main key&apos;s corner tab opens its pop-over.
-- **Pop-overs on Companion pages.** A Companion page can hold pop-overs, and the Button editor has a Pop-over section on a main button. Presets keep a page&apos;s pop-overs, loading one gives exactly the saved page, and Enter updates the selected preset.
-- **Module updates.** **Updates** on Module Connections lists every module with a newer version and what changed, with **Update** and **Update all**, and the sidebar shows the count. **Update automatically** covers every module, and **Use beta updates** counts beta releases as updates. New versions install only when Hubble restarts.
-- **Search modules.** A search field on Module Connections narrows the list by name, type, address or status. ⌘F puts the cursor in it.
-- **Module pages and windows:**
-  - A module opens in its own window at once.
-  - Every page is live and usable in every window.
-  - The pages shown most recently stay loaded, so switching back takes a frame or two.
-  - Edits made in a module window survive closing it or quitting HubDash.
-  - **Clear all columns** asks first, and its notice offers Undo.
-- **Fixes:**
-  - Saving a Companion page that has pop-overs no longer fails.
-  - A Stream Deck pop-over key runs what it shows, and covered keys take presses once the pop-over has settled.
-  - Undo and Redo in module grids change only the cells they changed.
-  - Promoting a module release to Stable no longer stops update checks, and an automatic update follows the channel a release has now.
-  - Importing an older file says which camera mappings it loses before you import it.
-  - An edit that took over from another is still sent when the one under it fails.
-- **Companion module 0.3.10** comes with this beta. Hubble asks you to install it before it writes a page that needs it.
+- **Copy a key&apos;s feedback to other keys.** Select a key&apos;s cell in the **Feedback** column and press ⌘C, then select other keys&apos; Feedback cells and press ⌘V. Each of those keys takes the copied key&apos;s feedback: the looks of every action, their place in the list, what each lights and its effect, and where the bar sits.
+  - The feedback goes to the same action column on each key, whatever action the key has there, and it is kept for a column with no action yet.
+  - A default belongs to one action, so a key with a different action gets the looks themselves, as its own.
+  - The pasted looks save as one step. If the bar also moves, that is a second step to undo.
+  - The Feedback column takes only a copied Feedback cell. Anything else on the clipboard is refused with a message, and nothing changes.
 
-This beta upgrades the saved workspace. Earlier versions of Hubble, 2.4.0 beta 1 included, can&apos;t open it afterwards.
+Everything in [2.4.0 beta 2](2.4.0-beta.2.md) is in this beta too. Like beta 2, it upgrades the saved workspace, and versions of Hubble before 2.4.0 beta 2 can&apos;t open it afterwards.
 
 This is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble&apos;s **Check for Updates…** window.</description>
-      <sparkle:version>2.4.0b2</sparkle:version>
-      <sparkle:shortVersionString>2.4.0-beta.2</sparkle:shortVersionString>
+      <sparkle:version>2.4.0b3</sparkle:version>
+      <sparkle:shortVersionString>2.4.0-beta.3</sparkle:shortVersionString>
       <sparkle:channel>beta</sparkle:channel>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.4.0-beta.2/Hubble-2.4.0-beta.2.pkg" sparkle:edSignature="8ZdgU6gjwoYw+4uh1CmreS+TYbfc5Gqat1hFty3WOSNvt2CSf0WBKZTpiTPYRDVjitOxgEP9tvAj+UfSApPoCg==" length="205510627" sparkle:installationType="package" type="application/octet-stream" />
+      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.4.0-beta.3/Hubble-2.4.0-beta.3.pkg" sparkle:edSignature="oik6BxSQkwl2GPa1IhFZJqMYQVNGt7FMuUrgYDxBtdJkE/Yc6/HQjXKStgUXq2oY7myjxuQRECNLfCw8xsRbDg==" length="205513872" sparkle:installationType="package" type="application/octet-stream" />
     </item>
     <item>
       <title>Hubble 2.3.0</title>
