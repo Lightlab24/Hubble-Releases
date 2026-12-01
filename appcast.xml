@@ -6,21 +6,27 @@
     <description>Stable and beta Hubble updates</description>
     <language>en</language>
     <item>
-      <title>Hubble 2.4.0-beta.5</title>
-      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.4.0-beta.5</link>
-      <pubDate>Tue, 01 Dec 2026 14:37:19 GMT</pubDate>
-      <description># Hubble 2.4.0 beta 5
+      <title>Hubble 2.4.0-beta.6</title>
+      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.4.0-beta.6</link>
+      <pubDate>Tue, 01 Dec 2026 20:58:39 GMT</pubDate>
+      <description># Hubble 2.4.0 beta 6
 
-- **An update at launch no longer asks to review module compatibility for nothing.** When an update installed as Hubble started and the administrator password prompt waited more than five minutes, Hubble showed **Review module compatibility before installing** with nothing to review. Module requirements are still checked against the new version.
+- **One Base Colors column, and a Feedback column you can drag.** A key&apos;s Text, Background, Outline and Bar colours are now one Base Colors column, drawn like the Feedback column. Double-click it for the key colours editor, and copy, paste or fill-drag it to give other keys the same look. The button editor&apos;s Button appearance shows the same one Base colors field. Drag the Feedback column by its heading anywhere among the Button columns, or back among the Result columns.
+- **The button editor&apos;s Feedbacks tab edits the key&apos;s whole feedback, and nothing in it moves.** The Feedbacks tab now holds the same feedback editor the Button Matrix&apos;s Feedback column opens: every feedback of the key, ticks to turn them off, Newest wins or List order, Light up, Effect and defaults. Each change saves as soon as it is finished and shows in the Feedback column at once, and an edit there shows in the tab. Action cards no longer show their own Button Feedback or Feedback Color, and the tab&apos;s On switch no longer turns the whole action off. Opening or closing a card, Collapse fields, a tab, Button appearance or the whole editor no longer moves the page, and &quot;Saving…&quot; or a field&apos;s error no longer pushes anything aside.
+- **A pop-over folds from the arrow on its main button&apos;s row number.** The Button Matrix&apos;s row numbers are a little wider on every sheet, with room on the left for a pop-over&apos;s fold arrow. A quick click anywhere in that arrow&apos;s part folds or opens the pop-over; a click on the number still selects the row, and a long press on either drags it. The small ▲/▼ marks that showed round folded rows are gone.
+- **A click just beside the selected cell selects the cell you see there.** The top few pixels of the row under the selected cell, and the edge of the cell beside it, now select that cell instead of grabbing the selection&apos;s outline. This works at every zoom, in the Button Matrix and module grids. After a click on a row number, the Selected cell box now names that row, not the one below it.
+- **Deleting an action column no longer rebuilds the Button Matrix.** Deleting an action column while a Status, Last Result, Live Key or Feedback cell was selected blanked the whole Button Matrix for a moment and rebuilt it, and the selection jumped back to the first cell. The column now goes at once, the rest of the grid stays as it was, and the selected cell stays selected. Undo and Redo of the delete do the same.
+- **Module pages open faster, and a module&apos;s window keeps opening.** A module page&apos;s files are read once and kept, and Hubble&apos;s controls load beside the page, so a module page opens sooner. Closing, reloading or losing a window now closes the module pages it had open, so a module&apos;s own window no longer stops opening after eight opens and closes.
+- **Hubble ships the Stable release of every built-in module.** A new computer now starts on HTTP Requests 1.2.2, System Actions 1.2.2, AJA KUMO 1.1.15, Blackmagic Videohub 1.1.15, CyanView Studio 1.1.3, LiveGrade 1.1.2, Ross Ultrix OGP 1.2.21 and TSL Tally 1.4.3, the versions on Stable, before it reaches the module catalog. Connections you already have keep the version they use.
 
-Everything in [2.4.0 beta 4](2.4.0-beta.4.md) is in this beta too. Like betas 2 to 4, it upgrades the saved workspace, and versions of Hubble before 2.4.0 beta 2 can&apos;t open it afterwards.
+Everything in [2.4.0 beta 5](2.4.0-beta.5.md) is in this beta too. Like betas 2 to 5, it upgrades the saved workspace, and versions of Hubble before 2.4.0 beta 2 can&apos;t open it afterwards.
 
 This is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble&apos;s **Check for Updates…** window.</description>
-      <sparkle:version>2.4.0b5</sparkle:version>
-      <sparkle:shortVersionString>2.4.0-beta.5</sparkle:shortVersionString>
+      <sparkle:version>2.4.0b6</sparkle:version>
+      <sparkle:shortVersionString>2.4.0-beta.6</sparkle:shortVersionString>
       <sparkle:channel>beta</sparkle:channel>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.4.0-beta.5/Hubble-2.4.0-beta.5.pkg" sparkle:edSignature="bPt+Yh/r1gIOlzHOIG7qugXRnEVmeMOAnPJ6GwqUHsIyxuoYPcXHKuO4bNQdKtr8ghJxswmRr6S08OXjReTWCg==" length="203677155" sparkle:installationType="package" type="application/octet-stream" />
+      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.4.0-beta.6/Hubble-2.4.0-beta.6.pkg" sparkle:edSignature="vCdS51mNmmLQX6tVpZ+ygRzZvIBzbp4SHJrwfO0A0OoCtIaSTXZJvHJpnTJqzO4b13csWrIfRJOhucR9UZ6SBw==" length="203856505" sparkle:installationType="package" type="application/octet-stream" />
     </item>
     <item>
       <title>Hubble 2.3.0</title>
