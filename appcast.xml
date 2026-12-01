@@ -6,25 +6,30 @@
     <description>Stable and beta Hubble updates</description>
     <language>en</language>
     <item>
-      <title>Hubble 2.4.0-beta.3</title>
-      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.4.0-beta.3</link>
-      <pubDate>Mon, 30 Nov 2026 22:00:20 GMT</pubDate>
-      <description># Hubble 2.4.0 beta 3
+      <title>Hubble 2.4.0-beta.4</title>
+      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.4.0-beta.4</link>
+      <pubDate>Tue, 01 Dec 2026 02:10:43 GMT</pubDate>
+      <description># Hubble 2.4.0 beta 4
 
-- **Copy a key&apos;s feedback to other keys.** Select a key&apos;s cell in the **Feedback** column and press ⌘C, then select other keys&apos; Feedback cells and press ⌘V. Each of those keys takes the copied key&apos;s feedback: the looks of every action, their place in the list, what each lights and its effect, and where the bar sits.
-  - The feedback goes to the same action column on each key, whatever action the key has there, and it is kept for a column with no action yet.
-  - A default belongs to one action, so a key with a different action gets the looks themselves, as its own.
-  - The pasted looks save as one step. If the bar also moves, that is a second step to undo.
-  - The Feedback column takes only a copied Feedback cell. Anything else on the clipboard is refused with a message, and nothing changes.
+- **Companion setup works with older Companion connections.** On Companion 4.3.4, setup could stop with &quot;Companion returned an unexpected response to connection discovery&quot; when Companion had a connection saved without an on/off setting. Setup now treats that connection as off, the way Companion does, and carries on.
+- **Copy Report when Companion setup fails.** Under the error on the **Companion** page, Hubble now shows Companion&apos;s version, Hubble&apos;s version and the step that failed. **Copy Report** puts the details on the clipboard to send to support: the versions, which Companion and profile, each step setup took, and the shape of Companion&apos;s last reply. Settings values and passwords are left out.
+- **Feedback is edited only in the key&apos;s Feedback column.** An action&apos;s feedback cells (its Feedback switch, Feedback Color and trigger) no longer show as columns of the action. Edit them in the key&apos;s **Feedback** column instead. Its tick there is the module&apos;s own Feedback switch: untick every feedback of an action and the switch goes off, tick any one and it comes back on. Copy, paste and fill carry it.
+- **HubDash reopens where you left it.** The main window comes back at its last size and place, as long as that place is still on a display, and it can now shrink to about a quarter of the screen. Each Button Matrix sheet also keeps its pinch zoom on this Mac. The zoom isn&apos;t saved in workspace exports, because it fits the sheet to this screen.
+- **Fill handles on the Feedback column.** Drag a fill handle from a key&apos;s Feedback cell to copy that key&apos;s feedback to the keys you drag over, the same as copy and paste.
+- **Turn off feedback for routers and DIT Browse.** Actions with one feedback colour, such as Ross Ultrix and the other routers, now have a tick in the key&apos;s feedback like every other feedback. Untick it and the key lights nothing for that action, while the action still runs.
+- **Drag feedbacks into order.** In the feedback editor, dropping on the top half of a row puts the feedback before it, the bottom half after it, and a line shows where it will land.
+- **Shown when collapsed is back** in an action&apos;s right-click menu.
+- **The Updates page starts with the Use beta updates switch.**
+- **Dragging no longer highlights the whole page.** Values you may want to copy, such as error messages, versions and addresses, can still be highlighted.
 
-Everything in [2.4.0 beta 2](2.4.0-beta.2.md) is in this beta too. Like beta 2, it upgrades the saved workspace, and versions of Hubble before 2.4.0 beta 2 can&apos;t open it afterwards.
+Everything in [2.4.0 beta 3](2.4.0-beta.3.md) is in this beta too. Like beta 2 and beta 3, it upgrades the saved workspace, and versions of Hubble before 2.4.0 beta 2 can&apos;t open it afterwards.
 
 This is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble&apos;s **Check for Updates…** window.</description>
-      <sparkle:version>2.4.0b3</sparkle:version>
-      <sparkle:shortVersionString>2.4.0-beta.3</sparkle:shortVersionString>
+      <sparkle:version>2.4.0b4</sparkle:version>
+      <sparkle:shortVersionString>2.4.0-beta.4</sparkle:shortVersionString>
       <sparkle:channel>beta</sparkle:channel>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.4.0-beta.3/Hubble-2.4.0-beta.3.pkg" sparkle:edSignature="oik6BxSQkwl2GPa1IhFZJqMYQVNGt7FMuUrgYDxBtdJkE/Yc6/HQjXKStgUXq2oY7myjxuQRECNLfCw8xsRbDg==" length="205513872" sparkle:installationType="package" type="application/octet-stream" />
+      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.4.0-beta.4/Hubble-2.4.0-beta.4.pkg" sparkle:edSignature="CHYlSMW0ijFs7X72zTV0sdwS96rjrnSu8JrG+pe2D6H5TRluQREqF0H1CAYOpwk3DUMzzsRX/BPSLOcF6Ep8BQ==" length="205563688" sparkle:installationType="package" type="application/octet-stream" />
     </item>
     <item>
       <title>Hubble 2.3.0</title>
