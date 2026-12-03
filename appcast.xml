@@ -6,23 +6,21 @@
     <description>Stable and beta Hubble updates</description>
     <language>en</language>
     <item>
-      <title>Hubble 2.4.0-beta.9</title>
-      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.4.0-beta.9</link>
-      <pubDate>Thu, 03 Dec 2026 00:41:44 GMT</pubDate>
-      <description># Hubble 2.4.0 beta 9
+      <title>Hubble 2.4.0-beta.10</title>
+      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.4.0-beta.10</link>
+      <pubDate>Thu, 03 Dec 2026 19:27:01 GMT</pubDate>
+      <description># Hubble 2.4.0 beta 10
 
-- **+ and − count through sources on a router&apos;s Routes sheet.** Dragging the **+** fill handle down a router&apos;s Routes sheet now steps through the source numbers (1, 2, 3…) instead of copying the first source into every row, and **−** steps down. **C** still copies. A step past the router&apos;s first or last source leaves that cell as it was. Any module grid can do the same for a list of numbered choices. Needs Ross Ultrix OGP 1.4.2, Blackmagic Videohub 1.2.3, AJA KUMO 1.2.3 or Evertz Quartz 1.2.2 from Module updates.
-- **Button layout zoom controls, and pop-overs that open without moving the page.** Button layout has zoom controls in its top bar on both the Companion and Stream Deck (Beta) tabs: − and + step through round sizes, a slider zooms smoothly, and the percentage puts it back to 100%. They work without a trackpad. Only the keys change size; the toolbar, the keys&apos; area and the Button editor stay where they are. Opening or closing a pop-over no longer moves anything: the page doesn&apos;t scroll, Whole page stays Whole page, a longer title no longer pushes the toolbar along, and the Stream Deck tab&apos;s Page settings stays in place, greyed out. The main button stays selected, and its editor looks the same open or closed.
-- **TSL Tally set up in one place, Red and Green tally in the Feedback column, Delete always in the column menu.** TSL Tally&apos;s settings are set only on its own page now: Module Connections names them with an **Open TSL Tally** button instead of showing them a second time. A TSL Tally row&apos;s feedback is in the key&apos;s **Feedback** column, like every other action&apos;s: **Red tally** (program) and **Green tally** (preview) on a Tally Feedback row, **Following** on Button Tally and TALLY Switch rows, each with its own colour, part, effect and tick; rows saved before keep their look. An action column&apos;s menu is as tall as the window allows, and **Delete action column** always shows below the part that scrolls. TSL names no longer say &quot;(BETA)&quot;. Needs TSL Tally 1.7.0 from Module updates, which also lets Setup change every TSL device on a Ross switcher, including the address it sends to, and shows on the Routing tab whether the router really made each route (with the router versions above).
+- **Salvos on the Ross Router page and a Recall Salvo key on the Button Matrix.** The Ross Router page has a **Routes | Salvos** switch beside **Patch | Spreadsheet** (the sheet called Routes is now Spreadsheet). A salvo is a saved set of destinations with a source on each level: build it by picking destinations and a source in Patch, or by typing in the Spreadsheet, where **+** and **−** count through destinations and sources and **C** copies. **Recall** sends the whole salvo at once, and the salvo list says **On router** while the router has all of it. Saved salvos stay editable: rename, change or delete them, with Undo. On the Button Matrix, **Recall Salvo** is a grouped action like Select SRC: with Automatic Take on the key recalls the salvo at once, otherwise its group&apos;s Take does, and the key lights while the router has the whole salvo. Salvos are saved with the workspace and travel with export and import. Needs Ross Ultrix OGP 1.5.0 from Module updates.
 
-Everything in [2.4.0 beta 7](2.4.0-beta.7.md) is in this beta too; there was no public beta 8. Like betas 2 to 7, it upgrades the saved workspace, and versions of Hubble before 2.4.0 beta 2 can&apos;t open it afterwards.
+Everything in [2.4.0 beta 9](2.4.0-beta.9.md) is in this beta too. Like betas 2 to 9, it upgrades the saved workspace, and versions of Hubble before 2.4.0 beta 2 can&apos;t open it afterwards.
 
 This is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble&apos;s **Check for Updates…** window.</description>
-      <sparkle:version>2.4.0b9</sparkle:version>
-      <sparkle:shortVersionString>2.4.0-beta.9</sparkle:shortVersionString>
+      <sparkle:version>2.4.0b10</sparkle:version>
+      <sparkle:shortVersionString>2.4.0-beta.10</sparkle:shortVersionString>
       <sparkle:channel>beta</sparkle:channel>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.4.0-beta.9/Hubble-2.4.0-beta.9.pkg" sparkle:edSignature="nylNF4hIuic2AL4eOfhbVFIrCB3B9rULIYyddvxEVh+/N7W/JNoubgViX4rOejkjTMcJSeSoz4kgiBUlNIrQDQ==" length="204301691" sparkle:installationType="package" type="application/octet-stream" />
+      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.4.0-beta.10/Hubble-2.4.0-beta.10.pkg" sparkle:edSignature="Lf4IWwzW4YoKrWTSnks3tDQetLnR22npcmitLa6XsaznjFxQ1wwHQi0IlM57Gw1OwLa+iVO3ZYKPVKyZyuYfDw==" length="204301570" sparkle:installationType="package" type="application/octet-stream" />
     </item>
     <item>
       <title>Hubble 2.3.0</title>
