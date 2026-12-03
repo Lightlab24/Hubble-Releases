@@ -6,25 +6,23 @@
     <description>Stable and beta Hubble updates</description>
     <language>en</language>
     <item>
-      <title>Hubble 2.4.0-beta.7</title>
-      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.4.0-beta.7</link>
-      <pubDate>Wed, 02 Dec 2026 20:30:51 GMT</pubDate>
-      <description># Hubble 2.4.0 beta 7
+      <title>Hubble 2.4.0-beta.9</title>
+      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.4.0-beta.9</link>
+      <pubDate>Thu, 03 Dec 2026 00:41:44 GMT</pubDate>
+      <description># Hubble 2.4.0 beta 9
 
-- **Ross sources and destinations read Max, and a size above the router&apos;s connects.** Leave Sources to load or Destinations to load blank on a Ross Ultrix OGP module and the box reads Max: Hubble loads every source and destination the router has, virtual ones included. Type a number to load fewer. A size larger than the router has now loads the whole router, where it used to stop the connection with a timeout. Needs Ross Ultrix OGP 1.4.0 from Module updates.
-- **Router size boxes read Max on Videohub and KUMO too, and take any number you type.** An empty Sources to load or Destinations to load box now reads Max on Blackmagic Videohub and AJA KUMO modules as well as Ross, and a newly added router module starts that way. A number above the most a size box takes is no longer refused: it is used as the most, and the box shows what it uses when you leave it. An Evertz Quartz does not report its size, so its two sizes stay numbers. Any module can now give one of its number boxes a word to read when empty. Needs Blackmagic Videohub 1.2.1 and AJA KUMO 1.2.1 from Module updates.
-- **HubDash fetches the module list once when it opens, and only what changed after that.** Opening HubDash, reloading it or opening it in a browser now fetches the module list once instead of four times, about 14 MB less on this workspace. The 3-second check then sends only the module whose state changed, not every running module. A catalog check that fails without internet now sends only the time of the attempt, not the whole catalog again. Older HubDash windows and older Hubbles keep working as before. Fixed: a HubDash window or browser page left open while its Hubble was replaced by an older version, 2.1 to 2.4.0-beta.1, never got its module update check through until it was reloaded. It now asks that Hubble the older way.
-- **Only Hubble in Applications opens at login and runs your workspace.** A test or backup copy of Hubble can no longer become the copy that opens at login, and any other copy that opens hands your workspace to Hubble in Applications, or asks first when it is newer. Switching to the Applications copy from the update window no longer hangs, reopens HubDash afterwards and names its backup `before-switch-to-applications-copy`; installing a previous version no longer hangs on quit either.
-- **Build a module, in Module Connections.** Module Connections has **Build a module** under the list of workspace modules, where the developer tools used to sit behind Add module. It walks a developer through four steps: download the developer kit, connect Claude or Codex to it and to this Hubble with one copied line, or create a starter and load it by hand, and send the finished module in. The developer kit that comes with it adds `load`, `submit` and `connect` commands and a connector for AI coding tools.
+- **+ and − count through sources on a router&apos;s Routes sheet.** Dragging the **+** fill handle down a router&apos;s Routes sheet now steps through the source numbers (1, 2, 3…) instead of copying the first source into every row, and **−** steps down. **C** still copies. A step past the router&apos;s first or last source leaves that cell as it was. Any module grid can do the same for a list of numbered choices. Needs Ross Ultrix OGP 1.4.2, Blackmagic Videohub 1.2.3, AJA KUMO 1.2.3 or Evertz Quartz 1.2.2 from Module updates.
+- **Button layout zoom controls, and pop-overs that open without moving the page.** Button layout has zoom controls in its top bar on both the Companion and Stream Deck (Beta) tabs: − and + step through round sizes, a slider zooms smoothly, and the percentage puts it back to 100%. They work without a trackpad. Only the keys change size; the toolbar, the keys&apos; area and the Button editor stay where they are. Opening or closing a pop-over no longer moves anything: the page doesn&apos;t scroll, Whole page stays Whole page, a longer title no longer pushes the toolbar along, and the Stream Deck tab&apos;s Page settings stays in place, greyed out. The main button stays selected, and its editor looks the same open or closed.
+- **TSL Tally set up in one place, Red and Green tally in the Feedback column, Delete always in the column menu.** TSL Tally&apos;s settings are set only on its own page now: Module Connections names them with an **Open TSL Tally** button instead of showing them a second time. A TSL Tally row&apos;s feedback is in the key&apos;s **Feedback** column, like every other action&apos;s: **Red tally** (program) and **Green tally** (preview) on a Tally Feedback row, **Following** on Button Tally and TALLY Switch rows, each with its own colour, part, effect and tick; rows saved before keep their look. An action column&apos;s menu is as tall as the window allows, and **Delete action column** always shows below the part that scrolls. TSL names no longer say &quot;(BETA)&quot;. Needs TSL Tally 1.7.0 from Module updates, which also lets Setup change every TSL device on a Ross switcher, including the address it sends to, and shows on the Routing tab whether the router really made each route (with the router versions above).
 
-Everything in [2.4.0 beta 6](2.4.0-beta.6.md) is in this beta too. Like betas 2 to 6, it upgrades the saved workspace, and versions of Hubble before 2.4.0 beta 2 can&apos;t open it afterwards.
+Everything in [2.4.0 beta 7](2.4.0-beta.7.md) is in this beta too; there was no public beta 8. Like betas 2 to 7, it upgrades the saved workspace, and versions of Hubble before 2.4.0 beta 2 can&apos;t open it afterwards.
 
 This is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble&apos;s **Check for Updates…** window.</description>
-      <sparkle:version>2.4.0b7</sparkle:version>
-      <sparkle:shortVersionString>2.4.0-beta.7</sparkle:shortVersionString>
+      <sparkle:version>2.4.0b9</sparkle:version>
+      <sparkle:shortVersionString>2.4.0-beta.9</sparkle:shortVersionString>
       <sparkle:channel>beta</sparkle:channel>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.4.0-beta.7/Hubble-2.4.0-beta.7.pkg" sparkle:edSignature="2eGlr3EHbqsAHrxocF0htxNCDshbD4BxhTTSLwZPpq5NV1GaKvGQ3a/PQjzsT51VYNwAasFYKVyXxQ/cmusFAg==" length="204310601" sparkle:installationType="package" type="application/octet-stream" />
+      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.4.0-beta.9/Hubble-2.4.0-beta.9.pkg" sparkle:edSignature="nylNF4hIuic2AL4eOfhbVFIrCB3B9rULIYyddvxEVh+/N7W/JNoubgViX4rOejkjTMcJSeSoz4kgiBUlNIrQDQ==" length="204301691" sparkle:installationType="package" type="application/octet-stream" />
     </item>
     <item>
       <title>Hubble 2.3.0</title>
