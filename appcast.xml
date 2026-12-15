@@ -6,34 +6,40 @@
     <description>Stable and beta Hubble updates</description>
     <language>en</language>
     <item>
-      <title>Hubble 2.4.0-beta.13</title>
-      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.4.0-beta.13</link>
-      <pubDate>Tue, 08 Dec 2026 17:25:32 GMT</pubDate>
-      <description># Hubble 2.4.0 beta 13
+      <title>Hubble 2.5.0-beta.1</title>
+      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.5.0-beta.1</link>
+      <pubDate>Tue, 15 Dec 2026 16:12:44 GMT</pubDate>
+      <description># Hubble 2.5.0 beta 1
 
-- **Feedback beside Base Colors, router columns collapse to SRC / DST, search in Add action, and deleting with Undo instead of a dialog.** The key&apos;s Feedback column starts right after Base Colors; a sheet where you dragged it somewhere keeps that place. Collapsing Button definition keeps only Button ID and your frozen columns, unless you tick more under When collapsed. Add action has a search box: type a connection, a module, a command or a row action such as Take, then Return to pick it and Return again to add it. A new router action column starts collapsed to SRC / DST, Action and Enabled; this needs Ross Ultrix OGP 1.8.0, Blackmagic Videohub 1.4.0, AJA KUMO 1.4.0 or Evertz Quartz 1.4.0 from Module updates, and router columns already in a workspace keep their layout. Deleting buttons or an action column no longer asks first: they go at once, and a toast at the bottom right offers Undo for four seconds (⌘Z works too). Redo and Ungroup pop-over work the same way. Removing a whole sheet still asks. A button brought back by Undo, or added above or below another, gets the selection on its own row instead of the last row.
-- **HubDash works in narrow windows.** In a narrow window, or at a larger zoom, nothing is cut off at the window&apos;s edge: a page keeps its width and scrolls sideways, a module page that fills the window fits it exactly, the spreadsheet tool strip scrolls to Columns, Freeze and Text size, and Button layout&apos;s top row wraps so zoom and Refresh stay in reach. In a very narrow window the sidebar folds to its icons.
-- **The Advanced editor searches a module&apos;s choices, such as Resolve macros.** An Advanced item for a workspace module, such as Resolve or System Actions, now opens the module&apos;s searchable list, the same as its Button Matrix cell. It used to be a plain text box, so typing a macro&apos;s name saved that text in place of the macro, and every press failed with &quot;This macro was deleted&quot;. The field shows the choice&apos;s name, not its saved ID, also while the key is pressed.
-- **Fill handles work on a column at the right edge of a scrolled grid.** Dragging a fill handle down an action column you just scrolled to fills that column again. The grid used to slide sideways as soon as you pressed the handle, so nothing was written. A fill dragged toward an edge still scrolls the grid, now only in the direction you are filling.
-- **Values typed into a switched-off router action are no longer marked invalid.** Typing a source into a router action whose Enabled is off showed &quot;Invalid SRC / DST&quot; even for a valid number. A switched-off action&apos;s cells are now left unchecked until you switch it on.
-- **LiveGrade columns no longer disappear when Hubble starts.** When a workspace&apos;s LiveGrade connection had no module version selected yet, its columns disappeared from the Button Matrix at startup. Hubble now selects the built-in LiveGrade and keeps every column and slot.
-- **A paste too long for one cell says so in plain words.** Pasting more than 4,096 characters into a Button Matrix cell now says &quot;A cell can hold at most 4,096 characters&quot; and leaves the cell unchanged, instead of showing validation code.
+- **A Condensed view of the Button Matrix.** **Sheet | Condensed** beside Search shows one strip per row, with the key at the start and related fields stacked two-high under the same section headers. Text, numbers, tick boxes and lists edit in place; a formula, colours, feedback and choices with settings of their own open on the sheet with their cell selected. Each sheet remembers its own view, and each sheet now keeps its own collapsed Button definition and Result sections too.
+- **Module pages look and behave like the rest of HubDash.** Hubble now draws the switches, pill buttons, dropdowns, bars, dialogs, side panels, menus, lists and sheet cells on a module&apos;s page, in Hubble&apos;s own look, with every state shown: a press lights at once, a command on its way shows a spinner, and a disabled control says why. A module page can draw its grid as lanes like the Button Matrix, with a header, status dot, on/off switch (which can carry a word such as &quot;Master&quot;) and footer per unit. Pages scroll and pinch smoothly, headings and frozen columns stay put through a zoom, each sheet keeps its zoom on this Mac, and **Sync zoom between sheets** zooms every sheet of a page together. A page stays open while Hubble is busy, and says what happened when it can&apos;t open. Docked side panels, such as a router&apos;s Levels, slide in and out. Each module picks this up in its own update, listed below.
+- **A module can show its devices in its Button Matrix lane.** When a unit is offline the lane&apos;s dot turns amber with the reason, the unit&apos;s values are dimmed, and a value that hasn&apos;t reached its device is highlighted yellow (**Pending** when the module names the device it waits for). A module can also supply a column&apos;s values itself, which you can&apos;t type over.
+- **Not sent is a yellow highlight again,** on module sheets, the Button Matrix, Condensed view and changed fields, instead of a tag that cut names short.
+- **Lanes.** Opening or closing a lane slides everything to its right as one piece, and only the sheet, not the controls above it. An action column whose columns are all hidden stays as a narrow lane with its header and switch. A lane&apos;s + is grayed out when there&apos;s nothing to expand, &quot;+N columns&quot; counts only what it would show, a minimized lane is never wider than the lane open, and lane headers have no tooltip. The column on/off switch sits right after the column&apos;s name, with no Undo message.
+- **Fill and selection.** The − copy + fill pill is smaller and grows near the pointer, works on a module sheet&apos;s frozen column, and a range on a module sheet has one blue outline round it, as on the Button Matrix.
+- **Router Matrix drags.** A drag across a router&apos;s Matrix routes each crosspoint it crosses, and Option-drag routes a diagonal in any of four directions, once the router module asks for it (Ross Ultrix OGP 1.9.0, Blackmagic Videohub 1.5.0, Evertz Quartz 1.5.0, AJA KUMO 1.5.0).
+- **Button Tally presses the on-air camera&apos;s key.** TSL Tally&apos;s Button Tally is a three-position switch, Off, Tally and Tally + Button, and a checklist you drag into order chooses which positions a key switches between. Needs TSL Tally 1.9.0 or later.
+- **Add action searches inside the Module connection dropdown.** Type on it to narrow the list to connections, commands and row actions such as a router&apos;s Take; Return picks, and a second Return adds the column.
+- **Shortcut cells record on double-click,** and typing 4 means the 4 key. Double-click opens the picker on other picker cells too.
+- **A module row with no valid Action keeps its other cells visible and editable,** a refused paste says which cell stopped it, and an incomplete row says what it still needs, such as &quot;Needs Camera&quot;.
+- **Delete leaves a module sheet&apos;s cell blank** on TSL Tally&apos;s Routing tab, VENICE Camera Control and FS-HDR&apos;s Setup, instead of raising an error. A blank a camera needs is outlined in red and that camera sits out of routing until it&apos;s filled in.
+- **Fewer red failure cards.** Hints, refused values and &quot;still opening&quot; answers show on the status line only; a card is kept for what really failed, and a failed save raises one card, not two.
+- **Fields in a TSL column can be reordered again** with TSL Tally 1.7.0 or later installed.
+- **Thin scrollbars that hide when not in use,** whatever the Mac&apos;s scroll bar setting, and a sheet scrolled to its right end stays put when a lane closes.
+- **Button layout opens with the whole panel in view,** so a Stream Deck Studio or a whole Companion page no longer runs off the right edge.
+- **No more unhide arrows** in the Button Matrix and Connections column headers; hidden columns come back from Columns.
+- **The blank row at the bottom of the Button Matrix comes back empty** after you type in it to add a button.
 
-Module betas out with this beta, from **Module updates**:
+Module betas out with this beta, from **Module updates**: FS-HDR 2.8.1, AJA KUMO 1.5.0, Blackmagic Videohub 1.5.0, Cyanview 0.10.0, CyanView RCP 1.4.1, CyanView Studio 1.1.5, DIT Browse 1.2.0, Evertz Quartz 1.5.0, Flanders 0.4.0, HTTP Requests 1.3.0, Light Encode 1.2.0, LiveGrade 1.2.0, MQTT Capture 1.2.0, Ping 0.6.0, Resolve 1.2.15, Ross Ultrix OGP 1.9.0, System Actions 1.3.0, TSL Tally 1.11.2 and VENICE Camera Control 0.5.2. TSL Tally 1.11.2 saves its routing in a newer form that an older TSL Tally can&apos;t read.
 
-- **Ross Ultrix OGP 1.8.0, Blackmagic Videohub 1.4.0, AJA KUMO 1.4.0 and Evertz Quartz 1.4.0:** new router action columns collapse to SRC / DST, Action and Enabled.
-- **Resolve 1.2.13:** a Switch node key lights On or Off to show whether its node is on, at once when pressed. Only keys with a macro have On and Off.
-- **Ping 0.3.1:** no answer is purple, so a lost ping never looks like a slow answer.
-- **Cyanview 0.6.20:** Select group, Deselect group and Toggle group keys (with All and Custom groups); a found box can go on a camera or replace a camera&apos;s RIO, named after the camera; and Camera Priority as a column and a default, reading Camera or Post.
-
-Everything in [2.4.0 beta 12](2.4.0-beta.12.md) is in this beta too. Like betas 2 to 12, it upgrades the saved workspace, and versions of Hubble before 2.4.0 beta 12 can&apos;t open it afterwards.
+Everything in [2.4.0 beta 13](2.4.0-beta.13.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and 13: versions of Hubble before 2.4.0 beta 12 can&apos;t open it. A file exported with a sheet in Condensed view, or with a reordered TSL column, may not import into an older version.
 
 This is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble&apos;s **Check for Updates…** window.</description>
-      <sparkle:version>2.4.0b13</sparkle:version>
-      <sparkle:shortVersionString>2.4.0-beta.13</sparkle:shortVersionString>
+      <sparkle:version>2.5.0b1</sparkle:version>
+      <sparkle:shortVersionString>2.5.0-beta.1</sparkle:shortVersionString>
       <sparkle:channel>beta</sparkle:channel>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.4.0-beta.13/Hubble-2.4.0-beta.13.pkg" sparkle:edSignature="8wR5VzDsvM5wQ53CQhq+QMCdIpDvOlsJLJUcKQu+rLEPsy0z922IVn9TOOifnAGbABnLjMfe7G41J6pKkRCQCg==" length="204361491" sparkle:installationType="package" type="application/octet-stream" />
+      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.1/Hubble-2.5.0-beta.1.pkg" sparkle:edSignature="I/edB/TBSfFV9Xs22iJsJgipoOYMYu28+RsH1xPXW5ljRtSBH/tKqfok2/N0zehCQ/pnMTfO6nzzLL/h8kVYBQ==" length="204737263" sparkle:installationType="package" type="application/octet-stream" />
     </item>
     <item>
       <title>Hubble 2.3.0</title>
