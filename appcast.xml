@@ -6,21 +6,23 @@
     <description>Stable and beta Hubble updates</description>
     <language>en</language>
     <item>
-      <title>Hubble 2.5.0-beta.2</title>
-      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.5.0-beta.2</link>
-      <pubDate>Wed, 16 Dec 2026 22:31:30 GMT</pubDate>
-      <description># Hubble 2.5.0 beta 2
+      <title>Hubble 2.5.0-beta.3</title>
+      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.5.0-beta.3</link>
+      <pubDate>Thu, 17 Dec 2026 00:28:50 GMT</pubDate>
+      <description># Hubble 2.5.0 beta 3
 
-- **Lists can show which devices are online.** A module&apos;s dropdowns and menus can show a status dot beside each choice, green or red, with the word at the end of the line when something is wrong. Cyanview 0.11.0 uses it in every list of controllers.
+- **Pair a device in Module Connections.** For modules that support pairing, click **Pair** and approve the request on the device. Hubble saves the key for future connections. You can pair again or forget the key at any time. Full configuration exports include the key in plain text, so keep those files private.
+- **Start a module with your coding agent.** Open **Build a module**, describe what you want and copy one prompt into your agent. It includes the developer kit link, a checksum and instructions for building and testing. Copying commands and downloading the kit now work in HubDash.
+- **Smoother opening and closing in module sheets.** When a group has no visible columns, only its header remains. Groups slide open and closed even at the right edge of the sheet, and the button stays under the pointer. Update Cyanview to 0.11.2 on the Beta channel for the matching Control and REMI changes.
 
-Everything in [2.5.0 beta 1](2.5.0-beta.1.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and later: versions of Hubble before 2.4.0 beta 12 can&apos;t open it. Cyanview 0.11.0 converts its saved setup when it first opens, and older Cyanview versions can&apos;t open it afterward.
+Everything in [2.5.0 beta 2](2.5.0-beta.2.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and later. Versions of Hubble before 2.4.0 beta 12 can&apos;t open it.
 
 This is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble&apos;s **Check for Updates…** window.</description>
-      <sparkle:version>2.5.0b2</sparkle:version>
-      <sparkle:shortVersionString>2.5.0-beta.2</sparkle:shortVersionString>
+      <sparkle:version>2.5.0b3</sparkle:version>
+      <sparkle:shortVersionString>2.5.0-beta.3</sparkle:shortVersionString>
       <sparkle:channel>beta</sparkle:channel>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.2/Hubble-2.5.0-beta.2.pkg" sparkle:edSignature="JXTIbkQVaBCEHdub2Pub4tvpnDF1ix8BPapJ9pkdcPnRwKYBkKzs/7WJCUQ9JGm1veWzdsMU6H1wp+JZTYJFDA==" length="204735706" sparkle:installationType="package" type="application/octet-stream" />
+      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.3/Hubble-2.5.0-beta.3.pkg" sparkle:edSignature="R62sxodPkb5pm6yXQRKZksRDgC7njX0xAAI9luOp7u7WAHIMP4meL2m9Iqj7pTPh0F8OHOssU7WPbw0lBwMxDA==" length="205127301" sparkle:installationType="package" type="application/octet-stream" />
     </item>
     <item>
       <title>Hubble 2.3.0</title>

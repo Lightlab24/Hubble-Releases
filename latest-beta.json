@@ -2,12 +2,12 @@
   "formatVersion": 1,
   "product": "hubble",
   "channel": "beta",
-  "version": "2.5.0-beta.2",
-  "publishedAt": "2026-12-16T22:31:30.000Z",
+  "version": "2.5.0-beta.3",
+  "publishedAt": "2026-12-17T00:28:50.000Z",
   "archive": {
-    "url": "https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.2/Hubble-2.5.0-beta.2.pkg",
-    "sha256": "f0be8d0720a5739743942f21b17551341df5d6690449cb07455ea4355346e915",
-    "size": 204735706
+    "url": "https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.3/Hubble-2.5.0-beta.3.pkg",
+    "sha256": "7707ab14abee0aa724ffbeadeacd3d0ebc9471e4e6aca508408b9c213968f12e",
+    "size": 205127301
   },
-  "releaseNotes": "# Hubble 2.5.0 beta 2\n\n- **Lists can show which devices are online.** A module's dropdowns and menus can show a status dot beside each choice, green or red, with the word at the end of the line when something is wrong. Cyanview 0.11.0 uses it in every list of controllers.\n\nEverything in [2.5.0 beta 1](2.5.0-beta.1.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and later: versions of Hubble before 2.4.0 beta 12 can't open it. Cyanview 0.11.0 converts its saved setup when it first opens, and older Cyanview versions can't open it afterward.\n\nThis is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble's **Check for Updates…** window."
+  "releaseNotes": "# Hubble 2.5.0 beta 3\n\n- **Pair a device in Module Connections.** For modules that support pairing, click **Pair** and approve the request on the device. Hubble saves the key for future connections. You can pair again or forget the key at any time. Full configuration exports include the key in plain text, so keep those files private.\n- **Start a module with your coding agent.** Open **Build a module**, describe what you want and copy one prompt into your agent. It includes the developer kit link, a checksum and instructions for building and testing. Copying commands and downloading the kit now work in HubDash.\n- **Smoother opening and closing in module sheets.** When a group has no visible columns, only its header remains. Groups slide open and closed even at the right edge of the sheet, and the button stays under the pointer. Update Cyanview to 0.11.2 on the Beta channel for the matching Control and REMI changes.\n\nEverything in [2.5.0 beta 2](2.5.0-beta.2.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and later. Versions of Hubble before 2.4.0 beta 12 can't open it.\n\nThis is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble's **Check for Updates…** window."
 }
