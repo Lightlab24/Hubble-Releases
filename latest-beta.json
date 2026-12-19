@@ -2,12 +2,12 @@
   "formatVersion": 1,
   "product": "hubble",
   "channel": "beta",
-  "version": "2.5.0-beta.6",
-  "publishedAt": "2026-12-19T16:07:32.000Z",
+  "version": "2.5.0-beta.7",
+  "publishedAt": "2026-12-19T20:23:52.000Z",
   "archive": {
-    "url": "https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.6/Hubble-2.5.0-beta.6.pkg",
-    "sha256": "d5f7208c6aa19fc2ce52f20814586a945dbc20f8e7ad48f62824980325d7edc9",
-    "size": 205135400
+    "url": "https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.7/Hubble-2.5.0-beta.7.pkg",
+    "sha256": "259ebbb9cd547b5e0dadda125020feaa3b01a0ef946088b73a1aed9e91c1d6c3",
+    "size": 205138111
   },
-  "releaseNotes": "# Hubble 2.5.0 beta 6\n\n- **A sheet's grid fits above its lane footers at once.** A Button Matrix sheet shown for the first time no longer has its grid run 28px under the lane footers until HubDash had a moment to spare, which could take most of a second while it was busy.\n\nEverything in [2.5.0 beta 5](2.5.0-beta.5.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and later. Versions of Hubble before 2.4.0 beta 12 can't open it.\n\nThis is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble's **Check for Updates…** window."
+  "releaseNotes": "# Hubble 2.5.0 beta 7\n\n- **Modules can show their own words and colours on their sidebar tab.** A module page's sidebar tab can now show the module's own marks: short words or a number, in any colour, up to four at once. They sit after the tab's name and never cover it: the name shortens first, then a long mark shortens its words. With the sidebar collapsed only the first shows, on the icon's corner. Ping 0.7.1 shows its offline devices this way, in its purple. A screen reader hears each mark after the tab's name (\"Ping, 3 offline\"). Modules ask for it with `module-page-custom-badges-v1`.\n\nEverything in [2.5.0 beta 6](2.5.0-beta.6.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and later. Versions of Hubble before 2.4.0 beta 12 can't open it.\n\nThis is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble's **Check for Updates…** window."
 }

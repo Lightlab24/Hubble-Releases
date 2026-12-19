@@ -6,21 +6,21 @@
     <description>Stable and beta Hubble updates</description>
     <language>en</language>
     <item>
-      <title>Hubble 2.5.0-beta.6</title>
-      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.5.0-beta.6</link>
-      <pubDate>Sat, 19 Dec 2026 16:07:32 GMT</pubDate>
-      <description># Hubble 2.5.0 beta 6
+      <title>Hubble 2.5.0-beta.7</title>
+      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.5.0-beta.7</link>
+      <pubDate>Sat, 19 Dec 2026 20:23:52 GMT</pubDate>
+      <description># Hubble 2.5.0 beta 7
 
-- **A sheet&apos;s grid fits above its lane footers at once.** A Button Matrix sheet shown for the first time no longer has its grid run 28px under the lane footers until HubDash had a moment to spare, which could take most of a second while it was busy.
+- **Modules can show their own words and colours on their sidebar tab.** A module page&apos;s sidebar tab can now show the module&apos;s own marks: short words or a number, in any colour, up to four at once. They sit after the tab&apos;s name and never cover it: the name shortens first, then a long mark shortens its words. With the sidebar collapsed only the first shows, on the icon&apos;s corner. Ping 0.7.1 shows its offline devices this way, in its purple. A screen reader hears each mark after the tab&apos;s name (&quot;Ping, 3 offline&quot;). Modules ask for it with `module-page-custom-badges-v1`.
 
-Everything in [2.5.0 beta 5](2.5.0-beta.5.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and later. Versions of Hubble before 2.4.0 beta 12 can&apos;t open it.
+Everything in [2.5.0 beta 6](2.5.0-beta.6.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and later. Versions of Hubble before 2.4.0 beta 12 can&apos;t open it.
 
 This is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble&apos;s **Check for Updates…** window.</description>
-      <sparkle:version>2.5.0b6</sparkle:version>
-      <sparkle:shortVersionString>2.5.0-beta.6</sparkle:shortVersionString>
+      <sparkle:version>2.5.0b7</sparkle:version>
+      <sparkle:shortVersionString>2.5.0-beta.7</sparkle:shortVersionString>
       <sparkle:channel>beta</sparkle:channel>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.6/Hubble-2.5.0-beta.6.pkg" sparkle:edSignature="PGkNPbO2IO3vPuTPGQT3jpH3uugsO7XOUl02LI79r+5JAUL0ti832k1Ua9+1tI+Hehp69CvpZkuYYkqI0dP2Dg==" length="205135400" sparkle:installationType="package" type="application/octet-stream" />
+      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.7/Hubble-2.5.0-beta.7.pkg" sparkle:edSignature="u9qgbnwqqbTCevrosJ6g3FQH5ndhBL1ArKRNE7jrb3c2Bk0C6HVy8DvBBk2WMs7kcL9vpsqBAUKCChWc27xbBA==" length="205138111" sparkle:installationType="package" type="application/octet-stream" />
     </item>
     <item>
       <title>Hubble 2.3.0</title>
