@@ -2,12 +2,12 @@
   "formatVersion": 1,
   "product": "hubble",
   "channel": "beta",
-  "version": "2.5.0-beta.5",
-  "publishedAt": "2026-12-19T15:35:49.000Z",
+  "version": "2.5.0-beta.6",
+  "publishedAt": "2026-12-19T16:07:32.000Z",
   "archive": {
-    "url": "https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.5/Hubble-2.5.0-beta.5.pkg",
-    "sha256": "db33053842ceec5914e7e2672061b95bdb908a2ee52d29f25cd82f9dd6346bd8",
-    "size": 205140714
+    "url": "https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.6/Hubble-2.5.0-beta.6.pkg",
+    "sha256": "d5f7208c6aa19fc2ce52f20814586a945dbc20f8e7ad48f62824980325d7edc9",
+    "size": 205135400
   },
-  "releaseNotes": "# Hubble 2.5.0 beta 5\n\n- **Module pages save again after saving stopped.** When the Hubble Agent's configuration process stopped, only a Button Matrix edit started it again. Until then every save from a module page failed with the old error, so a switch such as Ping's Pinging flipped back on its own and pinging couldn't be turned off. A module page's save now starts the process again and saves. If it can't start, editing pauses with the cause and Retry saving.\n- **Sleep no longer stops Hubble from saving.** When the Mac went to sleep in the middle of a configuration request, the Hubble Agent's configuration process failed the moment the Mac woke, and a problem message appeared. A request that sleep paused now finishes after the Mac wakes. A request that is really stuck still fails after its full time awake, and its log entry now names the request.\n- **The Live Key shows feedback from a collapsed module lane.** When a module lane, such as Cyanview's, was collapsed to a field the module gives no colour, like a camera's name or Feedback Color, the Live Key column stayed blank for every key that lane lit, while the key on the deck showed the feedback. The Live Key now shows it too. Switching the action off, changing its Action or turning its looks off still clears the Live Key at once, before the save finishes.\n\nEverything in [2.5.0 beta 4](2.5.0-beta.4.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and later. Versions of Hubble before 2.4.0 beta 12 can't open it.\n\nThis is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble's **Check for Updates…** window."
+  "releaseNotes": "# Hubble 2.5.0 beta 6\n\n- **A sheet's grid fits above its lane footers at once.** A Button Matrix sheet shown for the first time no longer has its grid run 28px under the lane footers until HubDash had a moment to spare, which could take most of a second while it was busy.\n\nEverything in [2.5.0 beta 5](2.5.0-beta.5.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and later. Versions of Hubble before 2.4.0 beta 12 can't open it.\n\nThis is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble's **Check for Updates…** window."
 }

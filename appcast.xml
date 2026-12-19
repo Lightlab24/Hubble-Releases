@@ -6,23 +6,21 @@
     <description>Stable and beta Hubble updates</description>
     <language>en</language>
     <item>
-      <title>Hubble 2.5.0-beta.5</title>
-      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.5.0-beta.5</link>
-      <pubDate>Sat, 19 Dec 2026 15:35:49 GMT</pubDate>
-      <description># Hubble 2.5.0 beta 5
+      <title>Hubble 2.5.0-beta.6</title>
+      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.5.0-beta.6</link>
+      <pubDate>Sat, 19 Dec 2026 16:07:32 GMT</pubDate>
+      <description># Hubble 2.5.0 beta 6
 
-- **Module pages save again after saving stopped.** When the Hubble Agent&apos;s configuration process stopped, only a Button Matrix edit started it again. Until then every save from a module page failed with the old error, so a switch such as Ping&apos;s Pinging flipped back on its own and pinging couldn&apos;t be turned off. A module page&apos;s save now starts the process again and saves. If it can&apos;t start, editing pauses with the cause and Retry saving.
-- **Sleep no longer stops Hubble from saving.** When the Mac went to sleep in the middle of a configuration request, the Hubble Agent&apos;s configuration process failed the moment the Mac woke, and a problem message appeared. A request that sleep paused now finishes after the Mac wakes. A request that is really stuck still fails after its full time awake, and its log entry now names the request.
-- **The Live Key shows feedback from a collapsed module lane.** When a module lane, such as Cyanview&apos;s, was collapsed to a field the module gives no colour, like a camera&apos;s name or Feedback Color, the Live Key column stayed blank for every key that lane lit, while the key on the deck showed the feedback. The Live Key now shows it too. Switching the action off, changing its Action or turning its looks off still clears the Live Key at once, before the save finishes.
+- **A sheet&apos;s grid fits above its lane footers at once.** A Button Matrix sheet shown for the first time no longer has its grid run 28px under the lane footers until HubDash had a moment to spare, which could take most of a second while it was busy.
 
-Everything in [2.5.0 beta 4](2.5.0-beta.4.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and later. Versions of Hubble before 2.4.0 beta 12 can&apos;t open it.
+Everything in [2.5.0 beta 5](2.5.0-beta.5.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and later. Versions of Hubble before 2.4.0 beta 12 can&apos;t open it.
 
 This is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble&apos;s **Check for Updates…** window.</description>
-      <sparkle:version>2.5.0b5</sparkle:version>
-      <sparkle:shortVersionString>2.5.0-beta.5</sparkle:shortVersionString>
+      <sparkle:version>2.5.0b6</sparkle:version>
+      <sparkle:shortVersionString>2.5.0-beta.6</sparkle:shortVersionString>
       <sparkle:channel>beta</sparkle:channel>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.5/Hubble-2.5.0-beta.5.pkg" sparkle:edSignature="6oLaxYRHc6U1qoNnuRppDZAZJgt9W1LFcwNAYoRdvCnylolyji2tk9C/HDf4XnXjNZRn6+8mk/xE7QcrpzKDBA==" length="205140714" sparkle:installationType="package" type="application/octet-stream" />
+      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.6/Hubble-2.5.0-beta.6.pkg" sparkle:edSignature="PGkNPbO2IO3vPuTPGQT3jpH3uugsO7XOUl02LI79r+5JAUL0ti832k1Ua9+1tI+Hehp69CvpZkuYYkqI0dP2Dg==" length="205135400" sparkle:installationType="package" type="application/octet-stream" />
     </item>
     <item>
       <title>Hubble 2.3.0</title>
