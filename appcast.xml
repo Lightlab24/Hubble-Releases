@@ -6,21 +6,23 @@
     <description>Stable and beta Hubble updates</description>
     <language>en</language>
     <item>
-      <title>Hubble 2.5.0-beta.7</title>
-      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.5.0-beta.7</link>
-      <pubDate>Sat, 19 Dec 2026 20:23:52 GMT</pubDate>
-      <description># Hubble 2.5.0 beta 7
+      <title>Hubble 2.5.0-beta.8</title>
+      <link>https://github.com/Lightlab24/Hubble-Releases/releases/tag/v2.5.0-beta.8</link>
+      <pubDate>Wed, 23 Dec 2026 00:08:17 GMT</pubDate>
+      <description># Hubble 2.5.0 beta 8
 
-- **Modules can show their own words and colours on their sidebar tab.** A module page&apos;s sidebar tab can now show the module&apos;s own marks: short words or a number, in any colour, up to four at once. They sit after the tab&apos;s name and never cover it: the name shortens first, then a long mark shortens its words. With the sidebar collapsed only the first shows, on the icon&apos;s corner. Ping 0.7.1 shows its offline devices this way, in its purple. A screen reader hears each mark after the tab&apos;s name (&quot;Ping, 3 offline&quot;). Modules ask for it with `module-page-custom-badges-v1`.
+- **Zooming the Button Matrix no longer flickers.** Pinching to zoom the Button Matrix in or out turned the grid black for a frame, many times in one pinch. The grid now stays drawn all the way through.
+- **The Router page and TSL Tally come only from their modules.** Hubble&apos;s own older Router screen is gone: the Router entry opens your router module&apos;s page, as it already did with every bundled router module. A router connection still on a module without a Router page, such as Ross Ultrix OGP 1.0.0, shows a notice in its place: update the module in Module Connections to get its Router page. A workspace with no router connection no longer shows a Router entry. TSL Tally is added from its module in Module Connections, like every other module. Hubble&apos;s own older form for it is gone.
+- **A key typed into a field its Action switched off is in the Status Log again.** Typing into a Button Matrix field that its row&apos;s Action switches off, such as Direct SRC while Select SRC is set, shows on the status line how to turn the field on, and the Status Log again gets one line naming the cell and why nothing was typed. Since such hints stopped raising a failure card, a key like that had left nothing in the Status Log. Two module-page details change with nothing new to see: a module&apos;s stylesheet can no longer restyle the hidden &quot;Not sent&quot; words that screen readers hear, and an empty lane&apos;s rounded header corners come from a mark Hubble sets, not a style rule that searches inside the lane.
 
-Everything in [2.5.0 beta 6](2.5.0-beta.6.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and later. Versions of Hubble before 2.4.0 beta 12 can&apos;t open it.
+Everything in [2.5.0 beta 7](2.5.0-beta.7.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and later. Versions of Hubble before 2.4.0 beta 12 can&apos;t open it.
 
 This is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble&apos;s **Check for Updates…** window.</description>
-      <sparkle:version>2.5.0b7</sparkle:version>
-      <sparkle:shortVersionString>2.5.0-beta.7</sparkle:shortVersionString>
+      <sparkle:version>2.5.0b8</sparkle:version>
+      <sparkle:shortVersionString>2.5.0-beta.8</sparkle:shortVersionString>
       <sparkle:channel>beta</sparkle:channel>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.7/Hubble-2.5.0-beta.7.pkg" sparkle:edSignature="u9qgbnwqqbTCevrosJ6g3FQH5ndhBL1ArKRNE7jrb3c2Bk0C6HVy8DvBBk2WMs7kcL9vpsqBAUKCChWc27xbBA==" length="205138111" sparkle:installationType="package" type="application/octet-stream" />
+      <enclosure url="https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.8/Hubble-2.5.0-beta.8.pkg" sparkle:edSignature="F5my5zq4QHqQzz8vJCpi77XzKrs21HqQvWljyRezfW75/cd3kUUDSGtwntFADZ/DoKzbhsxikKM7L1mkGNBsBg==" length="205577119" sparkle:installationType="package" type="application/octet-stream" />
     </item>
     <item>
       <title>Hubble 2.3.0</title>

@@ -2,12 +2,12 @@
   "formatVersion": 1,
   "product": "hubble",
   "channel": "beta",
-  "version": "2.5.0-beta.7",
-  "publishedAt": "2026-12-19T20:23:52.000Z",
+  "version": "2.5.0-beta.8",
+  "publishedAt": "2026-12-23T00:08:17.000Z",
   "archive": {
-    "url": "https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.7/Hubble-2.5.0-beta.7.pkg",
-    "sha256": "259ebbb9cd547b5e0dadda125020feaa3b01a0ef946088b73a1aed9e91c1d6c3",
-    "size": 205138111
+    "url": "https://github.com/Lightlab24/Hubble-Releases/releases/download/v2.5.0-beta.8/Hubble-2.5.0-beta.8.pkg",
+    "sha256": "54b6129bb77f10807368c70769e46693378a9cb698ab497d16150d5a37b47966",
+    "size": 205577119
   },
-  "releaseNotes": "# Hubble 2.5.0 beta 7\n\n- **Modules can show their own words and colours on their sidebar tab.** A module page's sidebar tab can now show the module's own marks: short words or a number, in any colour, up to four at once. They sit after the tab's name and never cover it: the name shortens first, then a long mark shortens its words. With the sidebar collapsed only the first shows, on the icon's corner. Ping 0.7.1 shows its offline devices this way, in its purple. A screen reader hears each mark after the tab's name (\"Ping, 3 offline\"). Modules ask for it with `module-page-custom-badges-v1`.\n\nEverything in [2.5.0 beta 6](2.5.0-beta.6.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and later. Versions of Hubble before 2.4.0 beta 12 can't open it.\n\nThis is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble's **Check for Updates…** window."
+  "releaseNotes": "# Hubble 2.5.0 beta 8\n\n- **Zooming the Button Matrix no longer flickers.** Pinching to zoom the Button Matrix in or out turned the grid black for a frame, many times in one pinch. The grid now stays drawn all the way through.\n- **The Router page and TSL Tally come only from their modules.** Hubble's own older Router screen is gone: the Router entry opens your router module's page, as it already did with every bundled router module. A router connection still on a module without a Router page, such as Ross Ultrix OGP 1.0.0, shows a notice in its place: update the module in Module Connections to get its Router page. A workspace with no router connection no longer shows a Router entry. TSL Tally is added from its module in Module Connections, like every other module. Hubble's own older form for it is gone.\n- **A key typed into a field its Action switched off is in the Status Log again.** Typing into a Button Matrix field that its row's Action switches off, such as Direct SRC while Select SRC is set, shows on the status line how to turn the field on, and the Status Log again gets one line naming the cell and why nothing was typed. Since such hints stopped raising a failure card, a key like that had left nothing in the Status Log. Two module-page details change with nothing new to see: a module's stylesheet can no longer restyle the hidden \"Not sent\" words that screen readers hear, and an empty lane's rounded header corners come from a mark Hubble sets, not a style rule that searches inside the lane.\n\nEverything in [2.5.0 beta 7](2.5.0-beta.7.md) is in this beta too. It uses the same saved workspace as 2.4.0 beta 12 and later. Versions of Hubble before 2.4.0 beta 12 can't open it.\n\nThis is a beta. It reaches Macs that have turned on **Get beta updates** in Hubble's **Check for Updates…** window."
 }
